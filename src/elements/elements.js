@@ -1,0 +1,11 @@
+export const brandLogo = document.querySelector(".navbar-brand img");
+export const themeButton = document.querySelector(".btn-theme");
+export const form = document.forms[0];
+export const searchInput = document.forms[0].querySelector('input[type="search"]');
+export const mediaGrid = document.querySelector("#media-grid");
+export const dropdownMenu = searchInput.nextElementSibling;
+export const modal = document.querySelector(".modal");
+export const modalHeader = modal.querySelector(".modal-header");
+export const modalBody = modal.querySelector(".modal-body");
+export const modalFooter = modal.querySelector(".modal-footer");
+export const pageLoader = document.querySelector("#page-loader");

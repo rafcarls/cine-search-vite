@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="h-100" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Cine Search</title>
+
+    <link rel="shortcut icon" href="./public/favicon.ico" type="image/x-icon" />
+
+    <link rel="stylesheet" href="src/style/style.css" />
+</head>
+
+<body class="d-flex flex-column h-100">
+    <nav class="navbar bg-body-tertiary">
+        <div class="container-fluid">
+            <div class="navbar-brand fw-bold m-0 d-flex align-items-center gap-1">
+                <img />
+                Cine Search
+            </div>
+
+            <div class="d-flex justify-content-end align-items-center">
+                <form class="w-100" role="search" method="post">
+                    <div class="dropdown">
+                        <div class="input-group">
+                            <label for="search-input" class="visually-hidden">Pesquisar por filmes e séries</label>
+                            <input
+                                class="form-control form-control-sm rounded-start"
+                                type="search"
+                                autocomplete="off"
+                                placeholder="Pesquisar"
+                                aria-label="Pesquisar por filmes e séries"
+                            />
+                            <ul class="dropdown-menu w-100"></ul>
+
+                            <button
+                                class="btn btn-sm btn-outline-success rounded-end"
+                                type="submit"
+                                aria-label="Pesquisar"
+                            >
+                                <i class="bi bi-search"></i>
+                                <span class="visually-hidden">Pesquisar</span>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                <button
+                    class="btn btn-theme border border-0"
+                    type="button"
+                    aria-label="Alternar entre temas claro e escuro"
+                >
+                    <i class="bi bi-moon-fill" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container gap-3 pt-3 pb-3" id="media-grid"></main>
+
+    <footer class="footer mt-auto p-3 bg-body-tertiary">
+        <p class="mb-0 text-center fw-semibold">
+            Desenvolvido por Rafael Carls |
+            <a href="https://www.omdbapi.com/" target="_blank" class="text-decoration-none">OMDb API</a>
+        </p>
+    </footer>
+
+    <div class="modal fade" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header d-flex align-items-start"></div>
+                <div class="modal-body"></div>
+                <div class="modal-footer"></div>
+            </div>
+        </div>
+    </div>
+
+    <div
+        class="d-none justify-content-center align-items-center position-fixed w-100 h-100 top-0 start-0 bg-dark bg-opacity-50"
+        id="page-loader"
+    >
+        <div class="spinner-border text-light" role="status"></div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
